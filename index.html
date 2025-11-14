@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <title>Brazil UFC</title>
+
+    <style>
+        body {
+            background-color: #ff0000;
+            color: #ff0000;
+        }
+
+        .card-img-top {
+            width: 40%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+            margin: 0 auto;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 50px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .card.border-charles {
+            border: 5px solid #000000;
+        }
+
+        .card.border-ruffy {
+            border: 5px solid #000000;
+        }
+
+        .card.border-moicano {
+            border: 5px solid #000000;
+        }
+
+        .card.border-mcgregor {
+            border: 5px solid #000000;
+        }
+
+        .card.border-topuria {
+            border: 5px solid #000000;
+        }
+
+        .card.border-khabib {
+            border: 5px solid #000000;
+        }
+
+        .card-body {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .card-text {
+            font-size: 0.9rem;
+            color: #000000;
+        }
+
+        .card-footer {
+            text-align: center;
+            background: #f8f9fa;
+            border-top: 1px solid #eaeaea;
+            padding: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-spacing {
+            margin-top: 50px;
+        }
+
+        .row-cols-md-3 .col {
+            display: flex;
+            justify-content: center;
+        }
+
+        .header {
+            background-color: #000000;
+            color: white;
+            padding: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        UFC Peso Leve
+    </div>
+
+    <h1>UFC Peso Leve</h1>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4 section-spacing">
+        <div class="col">
+            <div class="card h-100 border-charles">
+                <img src="./img/Charles.avif" alt="Charles do Bronx" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Charles do Bronx</h5>
+                    <p class="card-text">É um lutador completo, mas é predominantemente construído sobre a sua
+                        excelência no jiu-jitsu, onde é o recordista de finalizações na história do UFC.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Charles Oliveira</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-ruffy">
+                <img src="./img/Ruffy.jpeg" alt="Ruffy" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Ruffy</h5>
+                    <p class="card-text">O estilo de luta de Maurício Ruffy é caracterizado por ser uma abordagem
+                        agressiva e única, que ele e sua equipe chamam de "Ruffy Style". É um estilo baseado
+                        primariamente na trocação em pé, que ele descreve como uma "dança agressiva".</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Maurício de Lima</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-moicano">
+                <img src="./img/MOICANO_RENATO_L_09-28.avif" alt="Money Moicano" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Money Moicano</h5>
+                    <p class="card-text">O estilo de luta de Renato Moicano é caracterizado por ser um lutador versátil
+                        de MMA, com uma base sólida em Jiu-Jítsu, mas que se especializou na trocação e adota uma
+                        abordagem tática e cadenciada no octógono.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Renato Alves Carneiro</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4 section-spacing">
+        <div class="col">
+            <div class="card h-100 border-mcgregor">
+                <img src="./img/Mcgregor.webp" alt="The Notorious" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">The Notorious</h5>
+                    <p class="card-text">O estilo de luta de Conor McGregor é focado em um boxe de contra-ataque preciso
+                        e potente, explorando sua postura canhota e utilizando a movimentação e força de seus golpes
+                        para buscar o nocaute.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Conor McGregor</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-topuria">
+                <img src="./img/Topuria.jpeg" alt="El Matador" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">El Matador</h5>
+                    <p class="card-text">O estilo de luta de Ilia Topuria é uma combinação de um boxe potente e preciso
+                        com uma forte base no grappling, que o torna um lutador de MMA completo. Ele é agressivo, mas
+                        calculista, usando golpes curtos e potentes, e tem uma defesa sólida, com a capacidade de
+                        absorver poucos golpes e controlar o ritmo do combate em pé.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Ilia Topuria</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-khabib">
+                <img src="./img/Khabib.avif" alt="The Eagle" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">The Eagle</h5>
+                    <p class="card-text">O estilo de luta é predominantemente baseado em wrestling e sambo (uma arte marcial russa), com um foco avassalador na luta agarrada e controle no solo.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Khabib Nurmagomedov</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+
+
